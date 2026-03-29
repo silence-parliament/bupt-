@@ -1,0 +1,582 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Program xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="/ StateFileSchema.xsd" VIPLE_Type="1">
+  <Version>4.0.0.1</Version>
+  <ProgrammingPanel Name="Main">
+    <Variables />
+    <Activity IsFlipped="false">
+      <ActivityNameInt>19</ActivityNameInt>
+      <ActivityID>193</ActivityID>
+      <PreviousActivities />
+      <NextActivities />
+      <AlternateNextActivities />
+      <IncomingLines />
+      <OutgoingLines />
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>36.9637096774192</Left>
+        <Top>30.705</Top>
+      </Location>
+      <Values>
+        <Value Index="0">192.168.0.1</Value>
+        <Value Index="1">9999</Value>
+        <Value Index="2">WiFi</Value>
+        <Value Index="3">3000</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>23</ActivityNameInt>
+      <ActivityID>194</ActivityID>
+      <PreviousActivities />
+      <NextActivities>
+        <ActivityID>195</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines />
+      <OutgoingLines>
+        <GraphEdgeID>200</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>0</Left>
+        <Top>260.382419354838</Top>
+      </Location>
+      <Values>
+        <Value Index="0">机器人主机 0</Value>
+        <Value Index="1">4</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>1</ActivityNameInt>
+      <ActivityID>195</ActivityID>
+      <PreviousActivities>
+        <ActivityID>194</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>196</ActivityID>
+        <ActivityID>207</ActivityID>
+        <ActivityID>213</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>200</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>201</GraphEdgeID>
+        <GraphEdgeID>231</GraphEdgeID>
+        <GraphEdgeID>232</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>127.399193548387</Left>
+        <Top>148.414677419355</Top>
+      </Location>
+      <Values>
+        <Value>value</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>6</ActivityNameInt>
+      <ActivityID>196</ActivityID>
+      <PreviousActivities>
+        <ActivityID>195</ActivityID>
+      </PreviousActivities>
+      <NextActivities Index="0">
+        <ActivityID>211</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities>
+        <ActivityID>212</ActivityID>
+      </AlternateNextActivities>
+      <IncomingLines>
+        <GraphEdgeID>201</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines Index="0">
+        <GraphEdgeID>220</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines>
+        <GraphEdgeID>223</GraphEdgeID>
+      </AlternateOutgoingLines>
+      <Location>
+        <Left>265.923387096773</Left>
+        <Top>83.1001612903225</Top>
+      </Location>
+      <Values>
+        <Value Index="0">state.value&lt;20</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>3</ActivityNameInt>
+      <ActivityID>197</ActivityID>
+      <PreviousActivities>
+        <ActivityID>211</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>203</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>221</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>209</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>690.826612903224</Left>
+        <Top>115.398548387097</Top>
+      </Location>
+      <Values>
+        <Value>0.2</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>3</ActivityNameInt>
+      <ActivityID>198</ActivityID>
+      <PreviousActivities>
+        <ActivityID>211</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>205</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>222</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>212</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>593.931451612902</Left>
+        <Top>197.221129032258</Top>
+      </Location>
+      <Values>
+        <Value>0</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>4</ActivityNameInt>
+      <ActivityID>199</ActivityID>
+      <PreviousActivities Index="0">
+        <ActivityID>203</ActivityID>
+      </PreviousActivities>
+      <PreviousActivities Index="1">
+        <ActivityID>205</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>200</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines Index="0">
+        <GraphEdgeID>211</GraphEdgeID>
+      </IncomingLines>
+      <IncomingLines Index="1">
+        <GraphEdgeID>214</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>206</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>990.124999999998</Left>
+        <Top>207.987258064516</Top>
+      </Location>
+      <Values>
+        <Value Index="0">leftwheel</Value>
+        <Value Index="1">rightwheel</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>20</ActivityNameInt>
+      <ActivityID>200</ActivityID>
+      <PreviousActivities>
+        <ActivityID>199</ActivityID>
+      </PreviousActivities>
+      <NextActivities />
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>206</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines />
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>892.11693548387</Left>
+        <Top>431.204999999999</Top>
+      </Location>
+      <Values>
+        <Value Index="0">leftwheel</Value>
+        <Value Index="1">rightwheel</Value>
+        <Value Index="2">机器人主机 0</Value>
+        <Value Index="3">6</Value>
+        <Value Index="4">3</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>3</ActivityNameInt>
+      <ActivityID>202</ActivityID>
+      <PreviousActivities>
+        <ActivityID>212</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>205</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>226</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>213</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>552.94758064516</Left>
+        <Top>385.914677419354</Top>
+      </Location>
+      <Values>
+        <Value>0.2</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>5</ActivityNameInt>
+      <ActivityID>203</ActivityID>
+      <PreviousActivities>
+        <ActivityID>197</ActivityID>
+        <ActivityID>204</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>199</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>209</GraphEdgeID>
+        <GraphEdgeID>210</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>211</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>845.78629032258</Left>
+        <Top>200.092096774193</Top>
+      </Location>
+      <Values />
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>3</ActivityNameInt>
+      <ActivityID>204</ActivityID>
+      <PreviousActivities>
+        <ActivityID>212</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>203</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>225</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>210</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>562.278225806451</Left>
+        <Top>291.172741935483</Top>
+      </Location>
+      <Values>
+        <Value>0.2</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>5</ActivityNameInt>
+      <ActivityID>205</ActivityID>
+      <PreviousActivities>
+        <ActivityID>198</ActivityID>
+        <ActivityID>202</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>199</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>212</GraphEdgeID>
+        <GraphEdgeID>213</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>214</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>746.737903225806</Left>
+        <Top>347.229193548386</Top>
+      </Location>
+      <Values />
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>11</ActivityNameInt>
+      <ActivityID>206</ActivityID>
+      <PreviousActivities />
+      <NextActivities />
+      <AlternateNextActivities />
+      <IncomingLines />
+      <OutgoingLines />
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>872.342741935483</Left>
+        <Top>68.0275806451612</Top>
+      </Location>
+      <Values>
+        <Value>设小车避障距离20cm</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>2</ActivityNameInt>
+      <ActivityID>207</ActivityID>
+      <PreviousActivities>
+        <ActivityID>195</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>208</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>231</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>217</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>358.575289495451</Left>
+        <Top>440.53564516129</Top>
+      </Location>
+      <Values>
+        <Value>"超声波:"+value</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>28</ActivityNameInt>
+      <ActivityID>208</ActivityID>
+      <PreviousActivities>
+        <ActivityID>207</ActivityID>
+      </PreviousActivities>
+      <NextActivities />
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>217</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines />
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>571.74464433416</Left>
+        <Top>526.664677419354</Top>
+      </Location>
+      <Values>
+        <Value />
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>1</ActivityNameInt>
+      <ActivityID>209</ActivityID>
+      <PreviousActivities>
+        <ActivityID>210</ActivityID>
+      </PreviousActivities>
+      <NextActivities />
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>219</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines />
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>46.2943548387097</Left>
+        <Top>523.793709677419</Top>
+      </Location>
+      <Values>
+        <Value>oldvalue</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>3</ActivityNameInt>
+      <ActivityID>210</ActivityID>
+      <PreviousActivities />
+      <NextActivities>
+        <ActivityID>209</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines />
+      <OutgoingLines>
+        <GraphEdgeID>219</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>0</Left>
+        <Top>411.108225806451</Top>
+      </Location>
+      <Values>
+        <Value>20</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>6</ActivityNameInt>
+      <ActivityID>211</ActivityID>
+      <PreviousActivities>
+        <ActivityID>196</ActivityID>
+      </PreviousActivities>
+      <NextActivities Index="0">
+        <ActivityID>197</ActivityID>
+        <ActivityID>198</ActivityID>
+        <ActivityID>215</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities>
+        <ActivityID>212</ActivityID>
+      </AlternateNextActivities>
+      <IncomingLines>
+        <GraphEdgeID>220</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines Index="0">
+        <GraphEdgeID>221</GraphEdgeID>
+        <GraphEdgeID>222</GraphEdgeID>
+        <GraphEdgeID>229</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines>
+        <GraphEdgeID>224</GraphEdgeID>
+      </AlternateOutgoingLines>
+      <Location>
+        <Left>408.2376142441</Left>
+        <Top>78.7937096774191</Top>
+      </Location>
+      <Values>
+        <Value Index="0">state.oldvalue&lt;20</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>5</ActivityNameInt>
+      <ActivityID>212</ActivityID>
+      <PreviousActivities>
+        <ActivityID>196</ActivityID>
+        <ActivityID>211</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>204</ActivityID>
+        <ActivityID>202</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>223</GraphEdgeID>
+        <GraphEdgeID>224</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>225</GraphEdgeID>
+        <GraphEdgeID>226</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>426.898904566681</Left>
+        <Top>281.914677419354</Top>
+      </Location>
+      <Values />
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>2</ActivityNameInt>
+      <ActivityID>213</ActivityID>
+      <PreviousActivities>
+        <ActivityID>195</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>214</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>232</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>227</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>258.745967741935</Left>
+        <Top>542.454999999999</Top>
+      </Location>
+      <Values>
+        <Value>"旧超声波:"+state.oldvalue</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>28</ActivityNameInt>
+      <ActivityID>214</ActivityID>
+      <PreviousActivities>
+        <ActivityID>213</ActivityID>
+      </PreviousActivities>
+      <NextActivities />
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>227</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines />
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>586.036290322579</Left>
+        <Top>639.350161290321</Top>
+      </Location>
+      <Values>
+        <Value />
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>1</ActivityNameInt>
+      <ActivityID>215</ActivityID>
+      <PreviousActivities>
+        <ActivityID>211</ActivityID>
+      </PreviousActivities>
+      <NextActivities>
+        <ActivityID>217</ActivityID>
+      </NextActivities>
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>229</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines>
+        <GraphEdgeID>228</GraphEdgeID>
+      </OutgoingLines>
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>575.987903225805</Left>
+        <Top>17.7856451612903</Top>
+      </Location>
+      <Values>
+        <Value>value</Value>
+      </Values>
+    </Activity>
+    <Activity IsFlipped="false">
+      <ActivityNameInt>1</ActivityNameInt>
+      <ActivityID>217</ActivityID>
+      <PreviousActivities>
+        <ActivityID>215</ActivityID>
+      </PreviousActivities>
+      <NextActivities />
+      <AlternateNextActivities />
+      <IncomingLines>
+        <GraphEdgeID>228</GraphEdgeID>
+      </IncomingLines>
+      <OutgoingLines />
+      <AlternateOutgoingLines />
+      <Location>
+        <Left>727.431451612902</Left>
+        <Top>6.30177419354837</Top>
+      </Location>
+      <Values>
+        <Value>oldvalue</Value>
+      </Values>
+    </Activity>
+  </ProgrammingPanel>
+  <Variables>
+    <Variable>
+      <VariableName>value</VariableName>
+      <VariableType>System.Int32</VariableType>
+    </Variable>
+    <Variable>
+      <VariableName>oldvalue</VariableName>
+      <VariableType>System.Int32</VariableType>
+    </Variable>
+  </Variables>
+  <UsedCustomActivityNames />
+</Program>
